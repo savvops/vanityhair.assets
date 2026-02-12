@@ -1,0 +1,1 @@
+# vanityhair.assets
